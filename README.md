@@ -16,5 +16,4 @@
 </p>
 
 
-<p align="center">
- <a href=https://github.com/THE-TEMPIST>tempest's JamatoP</a>
+
