@@ -3,6 +3,7 @@
 </p>
 <p align="center">
   [🖌my🎄!] do re MI FA so la ti FU
+  [🖌my🎄!] whispers: Omg mildo kau besar sial - this is @artfufu in github btw
 </p>
 
 
