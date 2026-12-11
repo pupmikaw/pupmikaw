@@ -1,3 +1,4 @@
+<img width="288" height="360" alt="image" src="https://github.com/user-attachments/assets/176e7b46-d6e3-4284-85c9-9fa074c1c935" />
 
 <p align="center">
   <a href=https://colormytree.me/2026/01KB9BBTH49K73HDS5M5P90EH8>sign mi treee !</a>
@@ -11,9 +12,9 @@
   <p align="center"> <img alt=c635a734 src="https://komarev.com/ghpvc/?username=pupmikaw&label=headspace&color=183d8a ">
 </p>
   
-<p align="center"> <img ssrc="https://github.com/user-attachments/assets/5964a0d7-495a-41b8-8fb7-fe7d142dca5e"
+<p align="center"> <img ssrc="https://github.com/user-attachments/assets/176e7b46-d6e3-4284-85c9-9fa074c1c935"
   width="100"
-  align="LEFT"
+  align="center"
   </p>
 
 
