@@ -1,4 +1,4 @@
-<img width="288" height="360" alt="image" src="https://github.com/user-attachments/assets/176e7b46-d6e3-4284-85c9-9fa074c1c935" />
+<img width="288" height="360"  src="https://github.com/user-attachments/assets/176e7b46-d6e3-4284-85c9-9fa074c1c935" />
 
 <p align="center">
   <a href=https://colormytree.me/2026/01KB9BBTH49K73HDS5M5P90EH8>sign mi treee !</a>
