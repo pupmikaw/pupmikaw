@@ -19,7 +19,7 @@
 
 
   <p align="center">
-   <a href=https://pupmikaw.atabook.org>atabook</a> 𐂯 <a href=https://rentry.co/HlKlK0M0Rl >rentry</a> 𐂯 <a href=https://en.pronouns.page/@pupmikaw >prnspge</a>
+   <a href=https://pupmikaw.atabook.org>atabook</a> 𐂯 <a href=https://fluffle.cc/forgottensummer >fluffle</a> 𐂯 <a href=https://en.pronouns.page/@pupmikaw >prnspge</a>
 </p>
 
 
