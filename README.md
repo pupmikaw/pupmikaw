@@ -1,7 +1,4 @@
-i apologise to those who i wrote msg very not meaningful next year i will trust.
 
-<p align="center">
-  <a href=https://colormytree.me/2026/01KB9BBTH49K73HDS5M5P90EH8>sign mi treee !</a>
 </p>
 <p align="center">
   <a href=https://stupidchuds.straw.page>clickdat strawpage.now.</a>
