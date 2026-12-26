@@ -1,7 +1,7 @@
 
 </p>
 <p align="center">
-  <a href=https://stupidchuds.straw.page>clickdat strawpage.now.</a>
+  <a href=https://stupidchuds.straw.page>#cutefriends</a>
 </p>
 
 
